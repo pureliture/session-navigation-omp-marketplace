@@ -1,0 +1,35 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "session-navigation",
+  "owner": {
+    "name": "pureliture"
+  },
+  "metadata": {
+    "description": "Session Navigation plugin for Oh My Pi",
+    "version": "0.1.1",
+    "pluginRoot": "./plugins"
+  },
+  "plugins": [
+    {
+      "name": "session-navigation",
+      "version": "0.1.1",
+      "description": "Reversible context controls for OMP: deterministic Hide, session-model Summarize, and Unhide recovery without modifying stored session history.",
+      "author": {
+        "name": "pureliture"
+      },
+      "homepage": "https://github.com/pureliture/session-navigation/tree/353ea920f588848f3a8866a250539fcc03716a88/packages/omp",
+      "repository": "https://github.com/pureliture/session-navigation",
+      "license": "MIT",
+      "category": "productivity",
+      "keywords": [
+        "omp",
+        "context-management",
+        "session-navigation",
+        "hide",
+        "summarize",
+        "unhide"
+      ],
+      "source": "./plugins/session-navigation"
+    }
+  ]
+}
